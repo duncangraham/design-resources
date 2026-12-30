@@ -243,6 +243,7 @@ Know a resource that isn't listed below? Find something that's out of date or lo
 - [Pattern Maker](https://www.magicpattern.design/)
 - [Useful Figma Plugins](https://brianlovin.com/stack/figma)
 - [Untitled: Figma UI Kit](https://www.untitledui.com/)
+- [LobbyClip Photo Layout](https://www.lobbyclip.com/) - Free two-photo PNG composition without an account; separate AI video generation is paid.
 
 ---
 
